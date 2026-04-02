@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PraRoz</title>
+    <style>
+    body{
+        margin:0;
+        font-family:arial;
+
+
+    }
+    header{
+        display:flex;
+        justify-content: space-between;
+        text-align:center;
+        padding: 20px;
+
+    }
+    .b{
+      width:100%;
+      height:auto;
+      
+    }
+    .b img{
+        position:sticky;
+        display:block;
+    }
+   
+    .overlay {
+       display:flex;
+       justify-content: space-between;
+       padding: 20px;
+       top:5%;
+       left:50%;
+       position:absolute;
+       transform:translate(-50%,-50%);
+    }
+    .overlay  a{
+        display:flex;
+        text-decoration: none;
+        color:white;
+        padding:25px 80px;
+        
+        
+    }
+    .overlay a:hover{
+        color:pink;
+    }
+    .c{
+        color:Orange;
+    }
+    .m{
+       position:absolute;
+       top:30%;
+       color:white;
+    }
+    button{
+        background-color: orange;
+    }
+   .login-box {
+    width: 200px;
+    height:300px;
+    margin: 100px auto;
+    padding: 20px;
+    background:black;
+    border-radius: 10px;
+    box-shadow: 0 0 20px gray;
+    position:absolute;
+    right:200px;
+    top:5%;
+    
+}
+input{
+    background:black;   
+}
+
+
+.l{
+    color:white;
+}
+
+    </style>
+</head>
+<body>
+     <header>
+    <div class="b">
+    <img src="https://thumbs.dreamstime.com/b/photograph-canal-lined-rose-bushes-roses-one-side-water-plants-covered-english-petals-other-beautiful-327681662.jpg " width="100%;" height="500px;">
+       <div class="overlay">
+        <h1 class="c">PraRoz</h1>
+        <a href="#">Home</a>
+        <a href="#">About</a>
+        <a href="#">Service</a>
+        <a href="#">Design</a>
+        <a href="#">Contact</a>
+        <a href="#">Search</a>
+    </div>
+    
+    <div class="m">
+    <h1>Web Design & <br>
+    <span style="color:orange;">  Development</span>
+     Course</h1>
+    <p>web Design is a specialisation of the design stream.They also use HTML.<br>CSS.WYSIWYG editing software.mark up validators etc.<br>to create design elements.</p>
+    <button>JOIN US</button>
+</div>
+<div class="login-box">
+    <form>
+        <button>Login Here</button><br>
+        <br>
+        <br>
+        <input type="email" placeholder="Enter Email Here"><br>
+        <br>
+        <br>
+        <input type="password" placeholder="Enter Password Here"><br><br>
+        <br>
+        <br>
+        <button>Login</button>
+        <p class="l">Don't have an account?<br>Sign up here</p>
+    </form>
+    
+    </div>
+   </div>
+</header>
+
+</body>
+</html>
